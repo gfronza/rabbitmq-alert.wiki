@@ -1,5 +1,3 @@
-# Configuration file
-
 ## How to use a configuration file
 
 To define the configuration file to use while running `rabbitmq-alert`:
